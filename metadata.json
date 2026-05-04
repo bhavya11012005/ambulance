@@ -1,0 +1,9 @@
+{
+  "name": "OneTap Life Saver",
+  "description": "Smart emergency response system with voice input, AI decision engine, and live ambulance tracking.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
